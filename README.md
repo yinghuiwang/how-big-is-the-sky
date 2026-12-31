@@ -21,4 +21,4 @@ This repository holds only the published build of the game. The files here are g
 
 The character voices are AI-generated with an open-source model and do not imitate any real person.
 
-The characters, names, artwork, voices, music, dialogue and story are © 2026 yinghuiwang, [all rights reserved](LICENSE-ART.md). The program code is under the terms in [LICENSE](LICENSE).
+© 2026 yinghuiwang. [All rights reserved](LICENSE), covering the code as well as the characters, names, artwork, voices, music, dialogue and story. You may play the game, share its link and share screenshots non-commercially. Anything else requires prior written permission.

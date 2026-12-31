@@ -1,28 +1,56 @@
-适用范围 / Scope
-本许可只适用于程序代码。角色、名字、美术、配音、音乐、台词和故事不在此范围内，见 LICENSE-ART.md。
-The MIT License below covers the program code only. In this repository, "Software" does not
-include the characters, names, artwork, voices, music, dialogue or story; see LICENSE-ART.md.
+天空有多大
+© 2026 yinghuiwang，保留所有权利。
+
+适用范围
+本项目的全部内容，包括程序代码、角色、名字、标志、美术、配音、音乐、台词、故事、
+文档和设计稿（包括旧名“云朵快递队”），以及打包后的游戏、线上版本和由它们截取的
+画面和声音。
+
+可以做的
+- 在线玩，或把线上版本装到自己的设备上玩，包括在家里和课堂上给孩子玩。
+- 把游戏链接分享给别人。
+- 非商业地分享截图、录屏、评测和孩子自己画的同人画，并注明出自《天空有多大》。
+
+除此之外，都要先得到书面同意，包括但不限于
+- 复制、修改、发布或再分发代码和其他内容，不论原样还是改过，也不论是否收费。
+- 任何商业用途，包括周边、印刷品、付费内容和广告。
+- 使用这些名字、标志或形象，让人以为你的作品出自本项目或得到了认可。
+
+申请授权，请到这里留言：
+https://github.com/yinghuiwang/how-big-is-the-sky/issues
+
+以前的版本
+2026-12-31 及以前公开发布的版本，按当时附带的许可执行，已经给出的许可仍然有效：
+- 提交 3d395da 及更早的版本，整体按 MIT 许可发布。
+- 之后到提交 de7f37e 为止的版本，程序代码按 MIT 许可发布，角色、美术、配音、
+  音乐、台词和故事保留所有权利。
+本文件适用于之后的版本。
+
+第三方
+开发工具（esbuild、playwright-core 等）不包含在游戏里，各按自己的许可。
+
+其他
+- 本项目按现状提供，不作任何明示或默示的保证；在法律允许的范围内，作者不对使用
+  本项目造成的损失负责。
+- 本文件不限制法律本来就允许的合理使用，也不影响 GitHub 服务条款给用户的权利。
 
 ----------------------------------------------------------------------
 
-MIT License
+English summary (the Chinese text above prevails)
 
-Copyright (c) 2026 yinghuiwang
+How Big Is the Sky? (天空有多大)
+Copyright (c) 2026 yinghuiwang. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This covers everything in the project: program code, characters, names, artwork, voices,
+music, dialogue, story and documents, as well as the published build. You may play the game,
+install the online version on your own devices, share its link, and share non-commercial
+screenshots, videos, reviews and children's fan drawings with credit. Anything else,
+including copying, modifying or redistributing the code or other content, and any commercial
+use, needs prior written permission.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Versions published on or before 2026-12-31 stay under the terms they were released with:
+commit 3d395da and earlier entirely under the MIT License; later versions up to commit
+de7f37e with the program code under the MIT License and all other content reserved.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+The project is provided "as is", without warranty of any kind, express or implied. To the
+extent permitted by law, the author is not liable for any damages arising from its use.
