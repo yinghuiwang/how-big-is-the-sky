@@ -2,7 +2,7 @@
 // 页面、带指纹的脚本和配音：存过就直接用，打开和刷新都不用等网络。
 // 浏览器每次打开会自己检查这个文件有没有新版；新版整套存好后先等着，由页面挑时候换上（见 loader.js）
 const SHELL = ["./","manifest.webmanifest","game.9847dd95.js","icons/icon-192.png","icons/icon-180.png","voice/list.json"], VOICE = 'voice/';
-const APP = 'cloudpost-app-ad013605', CLIPS = 'cloudpost-clips';
+const APP = 'cloudpost-app-8bc775b1', CLIPS = 'cloudpost-clips';
 const at = f => new URL(f, self.registration.scope).href, LIST = VOICE && at(VOICE + 'list.json');
 const listIn = async name => { try { return await (await (await caches.open(name)).match(LIST)).json(); } catch { return null; } };
 
